@@ -1,6 +1,6 @@
 # 💰 Finsab - Application Web de Gestion Budgétaire
 
-Application complète de gestion budgétaire basée sur la **méthode du budget base zéro** avec support d'import OFX.
+Application complète de gestion budgétaire basée sur la **méthode du budget base zéro** avec support d'import QIF.
 
 ## 🎯 Features
 
